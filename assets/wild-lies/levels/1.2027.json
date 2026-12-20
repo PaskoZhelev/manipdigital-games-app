@@ -1,0 +1,617 @@
+{
+  "1": {
+  "levelSetup": {
+    "difficultyId": "HARD_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "Someone heavier than me did it",
+    "GIRAFFE": "A herbivore did it",
+    "BEAR": "A suspect next to me did it",
+    "SHEEP": "Someone lighter than 80 kg did it",
+    "DOG": "Bear and Sheep are lying",
+    "HORSE": "Two liars are next to each other"
+  },
+  "solution": {
+    "culprits": ["HORSE"],
+    "liars": ["BEAR", "SHEEP"]
+  }
+},
+  "2": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [4, 4]
+  },
+  "puzzle": {
+    "FOX": "The suspects next to me didn't do it",
+    "GIRAFFE": "I did it",
+    "BEAR": "Dog and I didn't do it",
+    "SHEEP": "I am sitting next to a liar",
+    "DOG": "Sheep didn't do it",
+    "HORSE": "A culprit is telling the truth"
+  },
+  "solution": {
+    "culprits": ["HORSE"],
+    "liars": ["FOX", "GIRAFFE", "HORSE", "SHEEP"]
+  }
+},
+  "3": {
+  "levelSetup": {
+    "difficultyId": "EXPERT_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 2,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Neither Sheep nor Dog did it",
+    "GIRAFFE": "Horse or Tiger did it (or both)",
+    "BEAR": "Two culprits have a different diet",
+    "SHEEP": "A culprit is telling the truth",
+    "DOG": "Bear did it",
+    "HORSE": "Giraffe and I didn't do it",
+    "TIGER": "I am sitting next to a liar"
+  },
+  "solution": {
+    "culprits": ["BEAR", "HORSE"],
+    "liars": ["HORSE"]
+  }
+},
+  "4": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [4, 4]
+  },
+  "puzzle": {
+    "FOX": "A culprit is lying",
+    "GIRAFFE": "The heaviest liar is a culprit",
+    "BEAR": "Someone lighter than me did it",
+    "SHEEP": "I didn't do it",
+    "DOG": "Someone lighter than 70 kg did it",
+    "HORSE": "Two liars are next to each other"
+  },
+  "solution": {
+    "culprits": ["HORSE"],
+    "liars": ["BEAR", "DOG", "FOX", "GIRAFFE"]
+  }
+},
+  "5": {
+  "levelSetup": {
+    "difficultyId": "EXPERT_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 2,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Someone lighter than 80 kg did it",
+    "GIRAFFE": "Bear did it",
+    "BEAR": "Fox or Giraffe did it (or both)",
+    "SHEEP": "Horse or I did it (or both)",
+    "DOG": "Fox did it",
+    "HORSE": "I did it",
+    "TIGER": "A herbivore did it"
+  },
+  "solution": {
+    "culprits": ["FOX", "HORSE"],
+    "liars": ["GIRAFFE"]
+  }
+},
+  "6": {
+  "levelSetup": {
+    "difficultyId": "EXPERT_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 2,
+    "possibleNumberOfLiars": [3, 4]
+  },
+  "puzzle": {
+    "FOX": "Horse didn't do it",
+    "GIRAFFE": "Someone heavier than me did it",
+    "BEAR": "A herbivore did it",
+    "SHEEP": "Two liars are next to each other",
+    "DOG": "The lightest culprit is telling the truth",
+    "HORSE": "Someone heavier than 75 kg did it",
+    "TIGER": "A carnivore did it"
+  },
+  "solution": {
+    "culprits": ["GIRAFFE", "SHEEP"],
+    "liars": ["GIRAFFE", "HORSE", "TIGER"]
+  }
+},
+  "7": {
+  "levelSetup": {
+    "difficultyId": "EASY_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Sheep didn't do it",
+    "GIRAFFE": "Bear and Sheep are telling the truth",
+    "BEAR": "Fox or Giraffe did it (or both)",
+    "SHEEP": "A culprit is telling the truth",
+    "DOG": "Someone heavier than 75 kg did it"
+  },
+  "solution": {
+    "culprits": ["GIRAFFE"],
+    "liars": ["DOG"]
+  }
+},
+  "8": {
+  "levelSetup": {
+    "difficultyId": "EASY_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Bear and Sheep are telling the truth",
+    "GIRAFFE": "Dog did it",
+    "BEAR": "The suspects next to me didn't do it",
+    "SHEEP": "A carnivore did it",
+    "DOG": "Fox or I did it (or both)"
+  },
+  "solution": {
+    "culprits": ["FOX"],
+    "liars": ["GIRAFFE"]
+  }
+},
+  "9": {
+  "levelSetup": {
+    "difficultyId": "HARD_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Horse didn't do it",
+    "GIRAFFE": "A carnivore did it",
+    "BEAR": "A culprit is telling the truth",
+    "SHEEP": "A herbivore did it",
+    "DOG": "Bear did it",
+    "HORSE": "Giraffe and I didn't do it"
+  },
+  "solution": {
+    "culprits": ["BEAR"],
+    "liars": ["SHEEP"]
+  }
+},
+  "10": {
+  "levelSetup": {
+    "difficultyId": "HARD_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "A herbivore did it",
+    "GIRAFFE": "Neither Sheep nor Dog did it",
+    "BEAR": "Fox and Giraffe are lying",
+    "SHEEP": "I am sitting next to a liar",
+    "DOG": "Someone heavier than me did it",
+    "HORSE": "A culprit is in between two lying suspects"
+  },
+  "solution": {
+    "culprits": ["HORSE"],
+    "liars": ["BEAR", "HORSE"]
+  }
+},
+  "11": {
+  "levelSetup": {
+    "difficultyId": "HARD_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "Neither Sheep nor Dog did it",
+    "GIRAFFE": "I did it",
+    "BEAR": "Horse is lying",
+    "SHEEP": "A suspect next to me did it",
+    "DOG": "Bear is lying",
+    "HORSE": "Someone lighter than 70 kg did it"
+  },
+  "solution": {
+    "culprits": ["GIRAFFE"],
+    "liars": ["BEAR", "SHEEP"]
+  }
+},
+  "12": {
+  "levelSetup": {
+    "difficultyId": "HARD_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "I am sitting next to a liar",
+    "GIRAFFE": "Someone lighter than 70 kg did it",
+    "BEAR": "A carnivore did it",
+    "SHEEP": "Fox or Giraffe did it (or both)",
+    "DOG": "A culprit is in between two lying suspects",
+    "HORSE": "Two liars are next to each other"
+  },
+  "solution": {
+    "culprits": ["FOX"],
+    "liars": ["GIRAFFE", "HORSE"]
+  }
+},
+  "13": {
+  "levelSetup": {
+    "difficultyId": "EASY_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Someone lighter than 70 kg did it",
+    "GIRAFFE": "Bear did it",
+    "BEAR": "A culprit is telling the truth",
+    "SHEEP": "A carnivore did it"
+  },
+  "solution": {
+    "culprits": ["BEAR"],
+    "liars": ["FOX"]
+  }
+},
+  "14": {
+  "levelSetup": {
+    "difficultyId": "EXPERT_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 2,
+    "possibleNumberOfLiars": [3, 4]
+  },
+  "puzzle": {
+    "FOX": "Bear and Sheep are telling the truth",
+    "GIRAFFE": "Horse and Tiger are lying",
+    "BEAR": "Two liars are next to each other",
+    "SHEEP": "Someone heavier than me did it",
+    "DOG": "A culprit is telling the truth",
+    "HORSE": "Giraffe didn't do it",
+    "TIGER": "Someone heavier than 75 kg did it"
+  },
+  "solution": {
+    "culprits": ["GIRAFFE", "HORSE"],
+    "liars": ["DOG", "GIRAFFE", "HORSE"]
+  }
+},
+  "15": {
+  "levelSetup": {
+    "difficultyId": "HARD_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Horse or I did it (or both)",
+    "GIRAFFE": "Neither Sheep nor Dog did it",
+    "BEAR": "A culprit is telling the truth",
+    "SHEEP": "A herbivore did it",
+    "DOG": "A carnivore did it",
+    "HORSE": "Dog is lying"
+  },
+  "solution": {
+    "culprits": ["HORSE"],
+    "liars": ["DOG"]
+  }
+},
+  "16": {
+  "levelSetup": {
+    "difficultyId": "EXPERT_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 2,
+    "possibleNumberOfLiars": [3, 4]
+  },
+  "puzzle": {
+    "FOX": "Two liars are next to each other",
+    "GIRAFFE": "Horse didn't do it",
+    "BEAR": "Dog is lying",
+    "SHEEP": "A carnivore did it",
+    "DOG": "Bear and Sheep are telling the truth",
+    "HORSE": "Fox or Giraffe did it (or both)",
+    "TIGER": "Giraffe or Bear did it (or both)"
+  },
+  "solution": {
+    "culprits": ["GIRAFFE", "HORSE"],
+    "liars": ["DOG", "GIRAFFE", "SHEEP"]
+  }
+},
+  "17": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [4, 4]
+  },
+  "puzzle": {
+    "FOX": "A herbivore did it",
+    "GIRAFFE": "Horse or I did it (or both)",
+    "BEAR": "Giraffe and I didn't do it",
+    "SHEEP": "Neither Giraffe nor Bear did it",
+    "DOG": "Someone lighter than me did it",
+    "HORSE": "Neither Sheep nor Dog did it"
+  },
+  "solution": {
+    "culprits": ["DOG"],
+    "liars": ["DOG", "FOX", "GIRAFFE", "HORSE"]
+  }
+},
+  "18": {
+  "levelSetup": {
+    "difficultyId": "HARD_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "Dog is lying",
+    "GIRAFFE": "Horse is lying",
+    "BEAR": "Someone lighter than 70 kg did it",
+    "SHEEP": "Horse or I did it (or both)",
+    "DOG": "Fox or I did it (or both)",
+    "HORSE": "Bear and Sheep are telling the truth"
+  },
+  "solution": {
+    "culprits": ["SHEEP"],
+    "liars": ["DOG", "GIRAFFE"]
+  }
+},
+  "19": {
+  "levelSetup": {
+    "difficultyId": "EXPERT_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 2,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Someone heavier than 90 kg did it",
+    "GIRAFFE": "Bear did it",
+    "BEAR": "Horse or I did it (or both)",
+    "SHEEP": "Giraffe or Bear did it (or both)",
+    "DOG": "Horse didn't do it",
+    "HORSE": "Fox or I did it (or both)",
+    "TIGER": "Two culprits are lying"
+  },
+  "solution": {
+    "culprits": ["BEAR", "FOX"],
+    "liars": ["TIGER"]
+  }
+},
+  "20": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [4, 4]
+  },
+  "puzzle": {
+    "FOX": "Dog did it",
+    "GIRAFFE": "Someone lighter than 80 kg did it",
+    "BEAR": "Giraffe didn't do it",
+    "SHEEP": "I didn't do it",
+    "DOG": "Neither Giraffe nor Bear did it",
+    "HORSE": "A herbivore did it"
+  },
+  "solution": {
+    "culprits": ["BEAR"],
+    "liars": ["DOG", "FOX", "GIRAFFE", "HORSE"]
+  }
+},
+  "21": {
+  "levelSetup": {
+    "difficultyId": "EASY_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "A culprit is lying",
+    "GIRAFFE": "I didn't do it",
+    "BEAR": "Someone lighter than 70 kg did it",
+    "SHEEP": "I did it"
+  },
+  "solution": {
+    "culprits": ["SHEEP"],
+    "liars": ["FOX"]
+  }
+},
+  "22": {
+  "levelSetup": {
+    "difficultyId": "HARD_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "A suspect next to me did it",
+    "GIRAFFE": "Horse didn't do it",
+    "BEAR": "A culprit is telling the truth",
+    "SHEEP": "A herbivore did it",
+    "DOG": "Giraffe didn't do it",
+    "HORSE": "Fox or Giraffe did it (or both)"
+  },
+  "solution": {
+    "culprits": ["GIRAFFE"],
+    "liars": ["DOG"]
+  }
+},
+  "23": {
+  "levelSetup": {
+    "difficultyId": "HARD_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "Dog and Horse are telling the truth",
+    "GIRAFFE": "Someone heavier than 75 kg did it",
+    "BEAR": "Fox or I did it (or both)",
+    "SHEEP": "Horse or I did it (or both)",
+    "DOG": "Giraffe and I didn't do it",
+    "HORSE": "Fox did it"
+  },
+  "solution": {
+    "culprits": ["FOX"],
+    "liars": ["SHEEP"]
+  }
+},
+  "24": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [4, 4]
+  },
+  "puzzle": {
+    "FOX": "Someone lighter than me did it",
+    "GIRAFFE": "A culprit is telling the truth",
+    "BEAR": "I didn't do it",
+    "SHEEP": "Dog and I didn't do it",
+    "DOG": "Sheep didn't do it",
+    "HORSE": "Bear did it"
+  },
+  "solution": {
+    "culprits": ["SHEEP"],
+    "liars": ["DOG", "GIRAFFE", "HORSE", "SHEEP"]
+  }
+},
+  "25": {
+  "levelSetup": {
+    "difficultyId": "HARD_2",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE", "TIGER"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Bear and Sheep are telling the truth",
+    "GIRAFFE": "Neither Sheep nor Dog did it",
+    "BEAR": "Horse or I did it (or both)",
+    "SHEEP": "A culprit is lying",
+    "DOG": "Giraffe and I didn't do it",
+    "HORSE": "Giraffe or Bear did it (or both)",
+    "TIGER": "Sheep didn't do it"
+  },
+  "solution": {
+    "culprits": ["HORSE"],
+    "liars": ["HORSE"]
+  }
+},
+  "26": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG", "HORSE"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [4, 4]
+  },
+  "puzzle": {
+    "FOX": "The heaviest liar is a culprit",
+    "GIRAFFE": "Horse or I did it (or both)",
+    "BEAR": "Fox did it",
+    "SHEEP": "I am sitting next to a liar",
+    "DOG": "Giraffe or Bear did it (or both)",
+    "HORSE": "Bear did it"
+  },
+  "solution": {
+    "culprits": ["FOX"],
+    "liars": ["DOG", "FOX", "GIRAFFE", "HORSE"]
+  }
+},
+  "27": {
+  "levelSetup": {
+    "difficultyId": "EASY_1",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Neither Giraffe nor Bear did it",
+    "GIRAFFE": "Fox or I did it (or both)",
+    "BEAR": "Fox or Giraffe did it (or both)",
+    "SHEEP": "Giraffe and I didn't do it",
+    "DOG": "Someone heavier than 90 kg did it"
+  },
+  "solution": {
+    "culprits": ["FOX"],
+    "liars": ["DOG"]
+  }
+},
+  "28": {
+  "levelSetup": {
+    "difficultyId": "EASY_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 1]
+  },
+  "puzzle": {
+    "FOX": "Giraffe is lying",
+    "GIRAFFE": "Someone heavier than 90 kg did it",
+    "BEAR": "Someone lighter than 80 kg did it",
+    "SHEEP": "Someone heavier than 75 kg did it"
+  },
+  "solution": {
+    "culprits": ["FOX"],
+    "liars": ["GIRAFFE"]
+  }
+},
+  "29": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "I am sitting next to a liar",
+    "GIRAFFE": "A culprit is in between two lying suspects",
+    "BEAR": "Dog is lying",
+    "SHEEP": "The heaviest liar is a culprit",
+    "DOG": "Fox and Giraffe are lying"
+  },
+  "solution": {
+    "culprits": ["DOG"],
+    "liars": ["DOG", "GIRAFFE"]
+  }
+},
+  "30": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "Someone lighter than 80 kg did it",
+    "GIRAFFE": "Bear is lying",
+    "BEAR": "Dog did it",
+    "SHEEP": "Two liars are next to each other",
+    "DOG": "I did it"
+  },
+  "solution": {
+    "culprits": ["DOG"],
+    "liars": ["GIRAFFE", "SHEEP"]
+  }
+},
+  "31": {
+  "levelSetup": {
+    "difficultyId": "MEDIUM_0",
+    "suspectsPlaying": ["FOX", "GIRAFFE", "BEAR", "SHEEP", "DOG"],
+    "exactNumberOfCulprits": 1,
+    "possibleNumberOfLiars": [1, 2]
+  },
+  "puzzle": {
+    "FOX": "Two liars are next to each other",
+    "GIRAFFE": "Dog is lying",
+    "BEAR": "Giraffe and I didn't do it",
+    "SHEEP": "Someone heavier than me did it",
+    "DOG": "Bear and Sheep are lying"
+  },
+  "solution": {
+    "culprits": ["SHEEP"],
+    "liars": ["DOG", "SHEEP"]
+  }
+}
+}
