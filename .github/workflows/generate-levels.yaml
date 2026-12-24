@@ -3,7 +3,7 @@ run-name: Generate ${{ inputs.game || 'all' }} levels (${{ inputs.month || 'auto
 
 on:
   schedule:
-    - cron: '0 0 20 * *'     # 20th of every month at 00:00 UTC
+    - cron: '17 0 20 * *'     # 20th of every month at 00:00 UTC
   workflow_dispatch:
     inputs:
       game:
